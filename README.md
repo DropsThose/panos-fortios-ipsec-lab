@@ -63,7 +63,7 @@ On the PA VM, I configured the IKE Phase 1 proposal. I set AES-256-cbc for encry
 
 <img width="2552" height="1243" alt="image" src="/assets/PA_ike_gateway2.png" />
 
-I configured the IKE Gateway, selecting ehternet1/1 as my interface, setting the local IP address to 192.168.100.1/31 and the peer address to 192.168.100.0. I chose to use a Pre-Shared Key for authentication. Under the Advanced Options, I set the IKE Crypto Profile to the previously created IKE Phase 1 proposal (to-fortigate-p1). 
+I configured the IKE Gateway, selecting ethernet1/1 as my interface, setting the local IP address to 192.168.100.1/31 and the peer address to 192.168.100.0. I chose to use a Pre-Shared Key for authentication. Under the Advanced Options, I set the IKE Crypto Profile to the previously created IKE Phase 1 proposal (to-fortigate-p1). 
 
 <img width="1277" height="1272" alt="image" src="/assets/fortigate_p1.png" />
 
