@@ -15,4 +15,4 @@ The root cause of the error messages I saw was that I did not have firewall rule
 
 ## Fix
 
-I added firewall rules and a static route to the 100E for the tunnel, as shown in step 5, and the issue was resolved!
+I added firewall rules and a static route to the 100E for the tunnel, as shown in [step 5](../README.md#5-routing--policies), and the issue was resolved!
